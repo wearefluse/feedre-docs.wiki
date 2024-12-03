@@ -8,6 +8,4 @@
 
 ## Lightspeed
 
-## etc...
-
 # Next steps
